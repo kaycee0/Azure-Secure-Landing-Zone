@@ -2,4 +2,4 @@
 .tfvars*
 *.log
 *.tfplan
-provider.tf
+providers.tf
